@@ -306,6 +306,99 @@ textarea { font-family: inherit; }
 }
 
 /* ============================================================
+   患者登记页
+   ============================================================ */
+.register-content, .symptoms-content {
+  width: 100%; max-width: 420px; padding: 24px 20px;
+}
+.step-title {
+  font-size: 1.1rem; font-weight: 700;
+  margin-bottom: 16px;
+}
+.step-desc {
+  font-size: 0.8rem; color: var(--text2); margin-bottom: 16px;
+}
+.identity-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.id-btn {
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+  padding: 14px 8px;
+  background: var(--bg2);
+  border: 1.5px solid rgba(0,255,136,0.15);
+  border-radius: var(--radius);
+  color: var(--text);
+  font-size: 0.8rem; font-weight: 600;
+  transition: all .25s;
+}
+.id-btn .id-emoji { font-size: 1.6rem; }
+.id-btn:active { transform: scale(0.95); }
+.id-btn.selected {
+  border-color: var(--green);
+  background: rgba(0,255,136,0.08);
+  box-shadow: 0 0 16px rgba(0,255,136,0.15);
+  color: var(--green);
+}
+
+/* 精神状态滑条 */
+.mood-section {
+  margin-top: 8px; padding: 16px; border-radius: var(--radius);
+  background: var(--bg2); border: 1px solid rgba(255,255,255,0.06);
+}
+.mood-section h3 {
+  font-size: 0.9rem; margin-bottom: 14px; text-align: center;
+}
+.mood-slider-row {
+  display: flex; align-items: center; gap: 12px;
+  font-size: 1.4rem;
+}
+.mood-slider {
+  -webkit-appearance: none; flex: 1; height: 6px;
+  border-radius: 3px; background: rgba(255,255,255,0.1);
+  outline: none;
+}
+.mood-slider::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 24px; height: 24px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--green), var(--cyan));
+  box-shadow: 0 0 12px rgba(0,255,136,0.4);
+  cursor: pointer;
+}
+.mood-labels {
+  display: flex; justify-content: space-between;
+  font-size: 0.65rem; color: var(--text3); margin-top: 6px;
+  padding: 0 20px;
+}
+
+/* ============================================================
+   症状速查页
+   ============================================================ */
+.symptom-grid {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin-bottom: 8px;
+}
+.symptom-tag {
+  padding: 8px 14px;
+  font-size: 0.8rem; font-weight: 600;
+  color: var(--text2);
+  background: var(--bg2);
+  border: 1.5px solid rgba(255,255,255,0.1);
+  border-radius: 24px;
+  cursor: pointer;
+  transition: all .25s;
+}
+.symptom-tag:active { transform: scale(0.95); }
+.symptom-tag.selected {
+  color: #fff;
+  background: rgba(0,255,136,0.1);
+  border-color: var(--green);
+  box-shadow: 0 0 10px rgba(0,255,136,0.15);
+}
+
+/* ============================================================
    页面3：扫描页
    ============================================================ */
 .scan-content {
